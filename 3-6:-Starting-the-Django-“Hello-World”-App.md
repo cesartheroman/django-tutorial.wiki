@@ -1,5 +1,3 @@
-# 3/6: Starting the Django “Hello World” App
-
 Before I could begin learning how to use Django to develop an app, I needed to first get an understanding of what I needed for my dev environment in order to run Python.
 
 ## Step 1) Installing Python:
